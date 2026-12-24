@@ -1,0 +1,51 @@
+Item,Difficulty_Index,Discrimination_Index,A_Count,A_Pct,B_Count,B_Pct,C_Count,C_Pct,D_Count,D_Pct,Difficulty_Level,Decision,Distractors_To_Change
+Item 1,0.836,0.146,27,15.25,0,0.0,148,83.62,0,0.0,Easy (Remember/Understand),Revise,"B, D"
+Item 2,0.955,0.042,3,1.69,1,0.56,169,95.48,2,1.13,Too Easy (>0.90),Revise,"A, B, D"
+Item 3,0.797,0.354,13,7.34,11,6.21,10,5.65,141,79.66,Easy (Remember/Understand),Retain,None
+Item 4,0.836,0.208,10,5.65,148,83.62,13,7.34,3,1.69,Easy (Remember/Understand),Revise,D
+Item 5,0.395,0.438,25,14.12,77,43.5,70,39.55,2,1.13,Difficult (Evaluate),Revise,D
+Item 6,0.661,0.5,117,66.1,11,6.21,14,7.91,32,18.08,Average (Apply/Analyze),Retain,None
+Item 7,0.774,0.458,12,6.78,24,13.56,137,77.4,2,1.13,Easy (Remember/Understand),Revise,D
+Item 8,0.689,0.583,17,9.6,122,68.93,22,12.43,14,7.91,Average (Apply/Analyze),Retain,None
+Item 9,0.842,0.229,7,3.95,6,3.39,149,84.18,13,7.34,Easy (Remember/Understand),Revise,"A, B"
+Item 10,0.486,0.583,43,24.29,86,48.59,11,6.21,35,19.77,Average (Apply/Analyze),Retain,None
+Item 11,0.672,0.479,119,67.23,16,9.04,36,20.34,3,1.69,Average (Apply/Analyze),Revise,D
+Item 12,0.814,0.354,13,7.34,13,7.34,144,81.36,4,2.26,Easy (Remember/Understand),Revise,D
+Item 13,0.621,0.417,110,62.15,43,24.29,11,6.21,9,5.08,Average (Apply/Analyze),Retain,None
+Item 14,0.407,0.5,32,18.08,72,40.68,35,19.77,36,20.34,Average (Apply/Analyze),Retain,None
+Item 15,0.847,0.333,150,84.75,6,3.39,8,4.52,11,6.21,Easy (Remember/Understand),Revise,"B, C"
+Item 16,0.836,0.458,148,83.62,6,3.39,10,5.65,11,6.21,Easy (Remember/Understand),Revise,B
+Item 17,0.576,0.667,102,57.63,35,19.77,26,14.69,12,6.78,Average (Apply/Analyze),Retain,None
+Item 18,0.898,0.312,7,3.95,159,89.83,9,5.08,0,0.0,Easy (Remember/Understand),Revise,"A, D"
+Item 19,0.627,0.604,26,14.69,12,6.78,111,62.71,26,14.69,Average (Apply/Analyze),Retain,None
+Item 20,0.881,0.229,156,88.14,16,9.04,2,1.13,1,0.56,Easy (Remember/Understand),Revise,"C, D"
+Item 21,0.734,0.5,21,11.86,130,73.45,11,6.21,13,7.34,Easy (Remember/Understand),Retain,None
+Item 22,0.542,0.5,29,16.38,96,54.24,13,7.34,37,20.9,Average (Apply/Analyze),Retain,None
+Item 23,0.915,0.25,4,2.26,162,91.53,6,3.39,3,1.69,Too Easy (>0.90),Revise,"A, C, D"
+Item 24,0.429,0.667,44,24.86,41,23.16,11,6.21,76,42.94,Average (Apply/Analyze),Retain,None
+Item 25,0.548,0.604,9,5.08,97,54.8,33,18.64,36,20.34,Average (Apply/Analyze),Retain,None
+Item 26,0.678,0.396,36,20.34,120,67.8,14,7.91,5,2.82,Average (Apply/Analyze),Revise,D
+Item 27,0.333,0.146,106,59.89,5,2.82,59,33.33,5,2.82,Difficult (Evaluate),Revise,"B, D"
+Item 28,0.864,0.333,3,1.69,7,3.95,153,86.44,11,6.21,Easy (Remember/Understand),Revise,"A, B"
+Item 29,0.678,0.479,47,26.55,120,67.8,6,3.39,2,1.13,Average (Apply/Analyze),Revise,"C, D"
+Item 30,0.853,0.396,17,9.6,4,2.26,3,1.69,151,85.31,Easy (Remember/Understand),Revise,"B, C"
+Item 31,0.718,0.458,127,71.75,20,11.3,8,4.52,20,11.3,Easy (Remember/Understand),Revise,C
+Item 32,0.706,0.417,2,1.13,41,23.16,125,70.62,6,3.39,Easy (Remember/Understand),Revise,"A, D"
+Item 33,0.605,0.5,21,11.86,6,3.39,107,60.45,41,23.16,Average (Apply/Analyze),Revise,B
+Item 34,0.554,0.458,49,27.68,6,3.39,22,12.43,98,55.37,Average (Apply/Analyze),Revise,B
+Item 35,0.689,0.479,5,2.82,45,25.42,122,68.93,3,1.69,Average (Apply/Analyze),Revise,"A, D"
+Item 36,0.65,0.625,19,10.73,35,19.77,115,64.97,4,2.26,Average (Apply/Analyze),Revise,D
+Item 37,0.627,0.667,55,31.07,8,4.52,111,62.71,1,0.56,Average (Apply/Analyze),Revise,"B, D"
+Item 38,0.678,0.521,39,22.03,13,7.34,120,67.8,2,1.13,Average (Apply/Analyze),Revise,D
+Item 39,0.763,0.417,22,12.43,14,7.91,135,76.27,4,2.26,Easy (Remember/Understand),Revise,D
+Item 40,0.627,0.5,6,3.39,14,7.91,44,24.86,111,62.71,Average (Apply/Analyze),Revise,A
+Item 41,0.627,0.375,28,15.82,2,1.13,34,19.21,111,62.71,Average (Apply/Analyze),Revise,B
+Item 42,0.831,0.292,5,2.82,147,83.05,17,9.6,6,3.39,Easy (Remember/Understand),Revise,"A, D"
+Item 43,0.531,0.729,19,10.73,32,18.08,94,53.11,29,16.38,Average (Apply/Analyze),Retain,None
+Item 44,0.633,0.583,28,15.82,112,63.28,32,18.08,3,1.69,Average (Apply/Analyze),Revise,D
+Item 45,0.65,0.312,33,18.64,20,11.3,115,64.97,7,3.95,Average (Apply/Analyze),Revise,D
+Item 46,0.525,0.688,93,52.54,11,6.21,45,25.42,26,14.69,Average (Apply/Analyze),Retain,None
+Item 47,0.395,0.521,42,23.73,16,9.04,70,39.55,46,25.99,Difficult (Evaluate),Retain,None
+Item 48,0.689,0.604,122,68.93,20,11.3,22,12.43,11,6.21,Average (Apply/Analyze),Retain,None
+Item 49,0.644,0.292,22,12.43,114,64.41,38,21.47,1,0.56,Average (Apply/Analyze),Revise,D
+Item 50,0.384,0.521,66,37.29,68,38.42,31,17.51,9,5.08,Difficult (Evaluate),Retain,None
